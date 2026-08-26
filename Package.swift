@@ -3,7 +3,7 @@
 
 import PackageDescription
 
-let version = Version("4.6.7")
+let version = Version("4.6.6")
 let package = Package(
     name: "ZohoDeskPortalConfiguration",
     platforms: [
@@ -21,7 +21,7 @@ let package = Package(
         .package(url: "https://github.com/zoho/ZDHelperKit-iOS.git", exact: "2.1.0")
     ],
     targets: [
-        .binaryTarget(name: "ZohoDeskPortalConfiguration", url: "https://maven.zohodl.com/ZohoDesk/ZohoDeskPortalConfiguration/\(version.description)/ZohoDeskPortalConfiguration.zip", checksum: "d47451cd9a36c08c5c01ddc9987c0ccc6648fce311d0b10fa003fe3f99ac5dba"),
+        .binaryTarget(name: "ZohoDeskPortalConfiguration", url: "https://maven.zohodl.com/ZohoDesk/ZohoDeskPortalConfiguration/\(version.description)/ZohoDeskPortalConfiguration.zip", checksum: "df6e584a88b17fad1074ceb043b7dd532fc28346c4b20551bedbdbe873c1497d"),
 
         .target(
             name: "ZohoDeskPortalConfigurationPackage",
