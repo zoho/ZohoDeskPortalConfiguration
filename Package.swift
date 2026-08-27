@@ -3,7 +3,7 @@
 
 import PackageDescription
 
-let version = Version("4.6.6")
+let version = Version("4.6.8")
 let package = Package(
     name: "ZohoDeskPortalConfiguration",
     platforms: [
@@ -16,12 +16,12 @@ let package = Package(
             targets: ["ZohoDeskPortalConfiguration", "ZohoDeskPortalConfigurationPackage"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/zoho/ZohoDeskPlatformUIKit.git", exact: "2.1.0-beta.3"),
+        .package(url: "https://github.com/zoho/ZohoDeskPlatformUIKit.git", exact: "2.1.0-beta.4"),
         .package(url: "https://github.com/zoho/ZohoDeskPortalAPIKit", exact: version),
         .package(url: "https://github.com/zoho/ZDHelperKit-iOS.git", exact: "2.1.0")
     ],
     targets: [
-        .binaryTarget(name: "ZohoDeskPortalConfiguration", url: "https://maven.zohodl.com/ZohoDesk/ZohoDeskPortalConfiguration/\(version.description)/ZohoDeskPortalConfiguration.zip", checksum: "df6e584a88b17fad1074ceb043b7dd532fc28346c4b20551bedbdbe873c1497d"),
+        .binaryTarget(name: "ZohoDeskPortalConfiguration", url: "https://maven.zohodl.com/ZohoDesk/ZohoDeskPortalConfiguration/\(version.description)/ZohoDeskPortalConfiguration.zip", checksum: "1a21e52cc256721a5177fa3632b5eef4611114bf8cb250c076d03cbd4eaeca06"),
 
         .target(
             name: "ZohoDeskPortalConfigurationPackage",
